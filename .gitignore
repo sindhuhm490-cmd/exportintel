@@ -1,0 +1,20 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/**/__pycache__/
+backend/*.pyc
+backend/uploads/
+backend/server.log
+backend/server_err.log
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment (keep .env.example, ignore actual .env)
+backend/.env
+
+# OS
+.DS_Store
+Thumbs.db
